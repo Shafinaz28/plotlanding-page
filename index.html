@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MagiXLand | Premium Real Estate Developers</title>
+  <meta name="description"
+    content="Leading real estate company offering premium apartments, villas, and plots in prime locations. Find your dream home with us.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .hero-bg {
+      background: linear-gradient(135deg, #ffffff 0%, #f9f9f9 100%);
+    }
+
+
+    .hero-pattern {
+      background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="%23ffffff08" points="0,1000 1000,0 1000,1000"/></svg>');
+      background-size: cover;
+    }
+
+    .property-card:hover .property-image {
+      transform: scale(1.05);
+    }
+
+    .feature-icon {
+      transition: all 0.3s ease;
+    }
+
+    .feature-card:hover .feature-icon {
+      transform: translateY(-5px);
+      color: #d36729cc;
+    }
+
+    .testimonial-card {
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    }
+
+    .whatsapp-float {
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+      }
+
+      70% {
+        box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+
+    .map-container {
+      height: 100%;
+      min-height: 300px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="fixed top-0 w-full bg-[#1D2F5D] shadow-md z-50">
+    <div class="container px-4 py-3">
+      <div class="flex justify-between items-center">
+        <div class="flex items-center">
+          <img src="./image/logo1.png" alt="MagiXLand Logo" class="h-12">
+        </div>
+
+        <div class="md:hidden">
+          <button class="text-gray-800 focus:outline-none">
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-bg pt-24 pb-16 md:pt-32 md:pb-24 relative overflow-hidden">
+    <div class="hero-pattern absolute inset-0"></div>
+    <div class="container px-4 relative z-10">
+      <div class="flex flex-col lg:flex-row items-center">
+
+        <!-- Form Section -->
+        <div class="lg:w-1/2">
+          <div id="contact" class="bg-white rounded-xl shadow-2xl p-6 max-w-md mx-auto">
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Get Free Consultation</h3>
+            <p class="text-gray-600 mb-4">Let us help you find your perfect home</p>
+            <form class="space-y-4">
+              <div class="relative">
+                <input type="text" placeholder="Your Name"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1D2F5D] focus:border-[#1D2F5D]">
+                <i class="fas fa-user absolute right-4 top-4 text-gray-400"></i>
+              </div>
+              <div class="relative">
+                <input type="email" placeholder="Email Address"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1D2F5D] focus:border-[#1D2F5D]">
+                <i class="fas fa-envelope absolute right-4 top-4 text-gray-400"></i>
+              </div>
+              <div class="relative">
+                <input type="tel" placeholder="Phone Number"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1D2F5D] focus:border-[#1D2F5D]">
+                <i class="fas fa-phone absolute right-4 top-4 text-gray-400"></i>
+              </div>
+              <div class="relative">
+                <select
+                  class="w-full px-4 py-3 border border-[#1D2F5D] rounded-lg focus:ring-2 focus:ring-[#1D2F5D] focus:border-[#1D2F5D] appearance-none">
+                  <option value="">Select Plot Size</option>
+                  <option value="542">542 sq ft</option>
+                  <option value="1200">1200 sq ft</option>
+                  <option value="2400">2400 sq ft</option>
+                </select>
+                <i class="fas fa-chevron-down absolute right-4 top-4 text-gray-400"></i>
+              </div>
+              <button type="submit"
+                class="w-full bg-[#1D2F5D] hover:bg-[#1D2F5D]/90 text-white font-bold py-3 px-4 rounded-lg transition flex items-center justify-center">
+                <i class="fas fa-paper-plane mr-2"></i> Submit Request
+              </button>
+              <p class="text-xs text-gray-500 text-center">
+                <i class="fas fa-lock mr-1"></i> Your information is 100% secure
+              </p>
+            </form>
+          </div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10">
+          <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1D2F5D] leading-tight mb-4">
+            Best Residential Plot In <span class="text-gray-800">Rajarajeshwari Nagar Bangalore</span>
+          </h1>
+          <p class="text-lg text-gray-700 mb-6">
+            Architha BG Enclave offers premium residential plots in the heart of Rajarajeshwari Nagar, Bangalore.
+            Choose from well-planned plots ranging from 542 to 2,400 sq ft in a serene and secure neighborhood.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#contact"
+              class="bg-[#1D2F5D] hover:bg-[#1D2F5D]/90 text-white font-bold py-3 px-6 rounded-lg transition flex items-center justify-center">
+              <i class="fas fa-phone-alt mr-2"></i> Book a Site Visit
+            </a>
+           
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+<section id="why-us" class="py-16 bg-white">
+  <div class="container px-4 mx-auto">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-3">Amenities & Features</h2>
+      <div class="w-20 h-1 bg-[#1D2F5D] mx-auto"></div>
+      <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+        Offers a well-planned lifestyle with features such as:
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+      
+      <!-- Card 1 -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow">
+        <h3 class="text-xl font-bold text-gray-800 mb-3">Lifestyle Amenities</h3>
+        <ul class="text-gray-600 list-disc list-inside space-y-1">
+          <li>Club house</li>
+          <li>Community hall</li>
+          <li>Gymnasium</li>
+          <li>Power backup</li>
+          <li>Rainwater harvesting</li>
+          <li>Water storage</li>
+          <li>Security</li>
+          <li>Vastu/Feng Shui compliant layout</li>
+        </ul>
+       
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow">
+        <h3 class="text-xl font-bold text-gray-800 mb-3">Infrastructure & Utilities</h3>
+        <ul class="text-gray-600 list-disc list-inside space-y-1">
+          <li>Sewage treatment plant</li>
+          <li>Visitor parking</li>
+          <li>Maintenance staff</li>
+          <li>Internal roads</li>
+          <li>Landscaped gardens</li>
+          <li>Street lighting</li>
+          <li>Meter room</li>
+          <li>Water conservation features</li>
+        </ul>
+      
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-gray-50 p-6 rounded-xl shadow">
+        <h3 class="text-xl font-bold text-gray-800 mb-3">Security & Community</h3>
+        <ul class="text-gray-600 list-disc list-inside space-y-1">
+          <li>Compound & gated community</li>
+          <li>24x7 security personnel</li>
+          <li>Street lighting</li>
+          <li>Vaastu-compliant design</li>
+        </ul>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- FAQ Section -->
+<!-- FAQ Section with Toggle -->
+<section class="bg-gray-50 py-12 px-4 md:px-10 lg:px-20">
+  <div class="max-w-3xl mx-auto">
+    <h2 class="text-3xl font-bold text-center text-gray-800 mb-10">Frequently Asked Questions</h2>
+    
+    <div class="space-y-4">
+
+      <!-- FAQ Item 1 -->
+      <div class="border border-gray-200 rounded-lg bg-white shadow-sm">
+        <button onclick="toggleFAQ(1)" class="w-full text-left px-5 py-4 font-semibold text-lg text-gray-800 flex justify-between items-center">
+          1. What is the location of Architha BG Enclave?
+          <span id="icon-1">+</span>
+        </button>
+        <div id="answer-1" class="px-5 pb-4 text-gray-700 hidden">
+          Architha BG Enclave is located in Rajarajeshwari Nagar, Southwest Bangalore – PIN 560098.
+        </div>
+      </div>
+
+      <!-- FAQ Item 2 -->
+      <div class="border border-gray-200 rounded-lg bg-white shadow-sm">
+        <button onclick="toggleFAQ(2)" class="w-full text-left px-5 py-4 font-semibold text-lg text-gray-800 flex justify-between items-center">
+          2. What are the available plot sizes?
+          <span id="icon-2">+</span>
+        </button>
+        <div id="answer-2" class="px-5 pb-4 text-gray-700 hidden">
+          Plot sizes range from 542 sq ft to 2,400 sq ft.
+        </div>
+      </div>
+
+
+      <!-- FAQ Item 3 -->
+      <div class="border border-gray-200 rounded-lg bg-white shadow-sm">
+        <button onclick="toggleFAQ(4)" class="w-full text-left px-5 py-4 font-semibold text-lg text-gray-800 flex justify-between items-center">
+          3. Is the project ready for possession?
+          <span id="icon-4">+</span>
+        </button>
+        <div id="answer-4" class="px-5 pb-4 text-gray-700 hidden">
+          Yes, possession is available as of November 2023.
+        </div>
+      </div>
+
+      <!-- FAQ Item 4 -->
+      <div class="border border-gray-200 rounded-lg bg-white shadow-sm">
+        <button onclick="toggleFAQ(5)" class="w-full text-left px-5 py-4 font-semibold text-lg text-gray-800 flex justify-between items-center">
+          4. Is the layout approved by authorities?
+          <span id="icon-5">+</span>
+        </button>
+        <div id="answer-5" class="px-5 pb-4 text-gray-700 hidden">
+          Yes, the layout is BBMP approved and follows RERA guidelines.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Contact & Location -->
+  <section id="contact" class="py-16 bg-gray-100">
+    <div class="container px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-3">Our Presence</h2>
+        <div class="w-20 h-1 bg-[#1D2F5D] mx-auto"></div>
+        <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+          We serve across Bangalore with a focus on prime locations with high growth potential
+        </p>
+      </div>
+
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+        <div class="flex flex-col lg:flex-row">
+          <div class="w-full lg:w-1/2">
+            <div class="h-full">
+
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.1775132201997!2d77.52772290986938!3d12.960490315070594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3fa175417bd7%3A0xc98da393a02ae60b!2sMagixland!5e0!3m2!1sen!2sin!4v1754374944668!5m2!1sen!2sin"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                class="min-h-[400px]"></iframe>
+            </div>
+          </div>
+          <div class="w-full lg:w-1/2 p-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Office Location</h3>
+            <div class="space-y-4">
+              <div class="flex items-start">
+                <div class="text-[#1D2F5D]text-xl mr-4 mt-1">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-gray-800">Head Office</h4>
+                  <p class="text-gray-600">105, above Prasad Netralaya, 2nd Cross Rd, Chandra Layout,
+                    Govindaraja Nagar
+                    Ward, Widia Layout, Attiguppe, Bengaluru, Karnataka 560040</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="text-[#1D2F5D] text-xl mr-4 mt-1">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-gray-800">Working Hours</h4>
+                  <p class="text-gray-600">Monday to Saturday: 9:30 AM to 6:30 PM</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="text-[#1D2F5D] text-xl mr-4 mt-1">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-gray-800">Contact</h4>
+                  <p class="text-gray-600">+91 888-48-58-399</p>
+                  <p class="text-gray-600">info@magixland.com</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-8">
+              <h4 class="font-bold text-gray-800 mb-3">Areas We Serve</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm">All Over
+                  Bangalore</span>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+ <footer class="bg-[#1D2F5D] text-white pt-4 pb-6">
+  <!-- Bottom Footer -->
+  <div class="text-center border-t border-[#9e8b6c] pt-2 text-sm text-gray-200">
+    © 2024 MagiXLand. All rights reserved.
+  </div>
+</footer>
+
+
+
+  <!-- WhatsApp Float Button
+  <a href="https://wa.me/917996166033"
+    class="whatsapp-float fixed bottom-8 right-8 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center text-white text-2xl shadow-lg z-50 hover:bg-green-600 transition">
+    <i class="fab fa-whatsapp"></i>
+  </a> -->
+
+  <script>
+    // Simple JavaScript for mobile menu toggle (can be expanded)
+    document.addEventListener('DOMContentLoaded', function () {
+      const mobileMenuButton = document.querySelector('.md\\:hidden button');
+      const navMenu = document.querySelector('nav');
+
+      mobileMenuButton.addEventListener('click', function () {
+        navMenu.classList.toggle('hidden');
+      });
+
+      // Smooth scrolling for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+
+          const targetId = this.getAttribute('href');
+          const targetElement = document.querySelector(targetId);
+
+          if (targetElement) {
+            window.scrollTo({
+              top: targetElement.offsetTop - 80,
+              behavior: 'smooth'
+            });
+
+            // Close mobile menu if open
+            if (!navMenu.classList.contains('hidden')) {
+              navMenu.classList.add('hidden');
+            }
+          }
+        });
+      });
+    });
+
+    <!-- Toggle Script -->
+
+  function toggleFAQ(id) {
+    const answer = document.getElementById(`answer-${id}`);
+    const icon = document.getElementById(`icon-${id}`);
+    
+    if (answer.classList.contains('hidden')) {
+      answer.classList.remove('hidden');
+      icon.innerText = '−';
+    } else {
+      answer.classList.add('hidden');
+      icon.innerText = '+';
+    }
+  }
+
+  </script>
+</body>
+
+</html>
